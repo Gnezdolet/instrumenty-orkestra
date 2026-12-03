@@ -1,5 +1,5 @@
 // Offline cache for pocoapoco.ru: page and photos are kept after the first visit.
-const CACHE = "orkestra-v1";
+const CACHE = "orkestra-v2";
 const THUMBS = Array.from({ length: 37 }, (_, i) => "img/t" + String(i + 1).padStart(2, "0") + ".webp");
 const CORE = ["./", "index.html", "img/babitskaya.webp", "img/babitskaya_m.webp", ...THUMBS];
 
