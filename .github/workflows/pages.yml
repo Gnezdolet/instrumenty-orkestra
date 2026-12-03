@@ -25,7 +25,7 @@ jobs:
       - name: Assemble site from parts
         run: |
           mkdir -p _site
-          cp index.html _site/index.html
+          cp index.html _site/index.html && cp sw.js _site/sw.js
           cat instrumenty-orkestra.pdf.part-0 instrumenty-orkestra.pdf.part-1 > _site/instrumenty-orkestra.pdf
           touch _site/.nojekyll && python3 extract_photos.py
           sha256sum -c checksums.sha256
