@@ -6,7 +6,7 @@ os.makedirs("_site/img", exist_ok=True)
 imgs = re.findall(r'<img src="data:image/jpeg;base64,([^"]+)"', src)
 for i, b in enumerate(imgs, 1):
     open(f"_site/img/{i:02d}.jpg", "wb").write(base64.b64decode(b))
-for f in glob.glob("img_fix/*.jpg"):
+for f in glob.glob("img_fix/*"):
     shutil.copy(f, "_site/img/" + os.path.basename(f))
-print("photos:", len(imgs), "fixed:", len(glob.glob("img_fix/*.jpg")))
+print("photos:", len(imgs), "fixed:", len(glob.glob("img_fix/*")))
 assert len(imgs) == 37
